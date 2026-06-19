@@ -58,7 +58,8 @@ Dashboard menampilkan KPI utama, insight, alert, risiko, peluang bisnis, tren, d
 
 ### 3. Chatbot AI Business Assistant
 
-![Chatbot AI](docs/screenshots/chatbot.png)
+![Chatbot AI](docs/screenshots/chatbot1.png)
+![Chatbot AI](docs/screenshots/chatbot2.png)
 
 Chatbot memungkinkan pengguna bertanya langsung ke data, misalnya total omzet, produk terlaris, risiko yang perlu diwaspadai, atau rekomendasi bisnis.
 
